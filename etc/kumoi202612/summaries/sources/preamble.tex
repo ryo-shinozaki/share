@@ -1,0 +1,23 @@
+\documentclass[a4paper,10pt]{article}
+\usepackage{fontspec,xeCJK}
+\setmainfont{TeX Gyre Termes}
+\setCJKmainfont{IPAexMincho}
+\setCJKsansfont{IPAexGothic}
+\usepackage[margin=21mm,headheight=15pt,footskip=12mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,array,tabularx,xcolor,fancyhdr}
+\usepackage[unicode,colorlinks=true,urlcolor=blue,linkcolor=blue]{hyperref}
+\definecolor{ink}{HTML}{183B56}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily 推奨6論文｜日本語要約}
+\fancyhead[R]{\small 2026年12月10日作成}
+\fancyfoot[C]{\small\thepage}
+\setlength{\parindent}{1em}
+\setlength{\parskip}{5pt}
+\renewcommand{\baselinestretch}{1.22}
+\setlength{\emergencystretch}{3em}
+\newcommand{\topic}[1]{\par\vspace{7pt}{\large\sffamily\color{ink} #1}\par\vspace{3pt}}
+\newcommand{\paperhead}[3]{{\small\sffamily 文献一覧 No. #1}\par{\LARGE\sffamily\color{ink}#2}\par\vspace{6pt}{\small #3}\par}
+\newcommand{\source}[1]{\par{\footnotesize\color{ink} 原文の参照箇所：#1}\par}
+\newcommand{\takeaway}[1]{\par\vspace{5pt}\noindent\colorbox{ink!7}{\parbox{0.94\linewidth}{\sffamily #1}}\par\vspace{4pt}}
+\newcommand{\pagenote}{\par\vfill{\footnotesize 本資料は原論文を踏まえた独自の日本語要約であり、全文訳ではない。数式の記号は説明のため一部統一した。「応用上の考察」は要約作成者の解釈である。}}

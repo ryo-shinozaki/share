@@ -1,0 +1,125 @@
+{
+  "checked_on": "2026-12-10",
+  "items": [
+    {
+      "no": 1,
+      "ok": true,
+      "file": "papers/01_Teunter_2010_Compound_binomial.pdf",
+      "url": "https://pure.rug.nl/ws/files/156208746/Determining_order_up_to_levels_under_periodic_review_for_compound.pdf",
+      "pages": "7",
+      "error": ""
+    },
+    {
+      "no": 2,
+      "ok": true,
+      "file": "papers/02_Syntetos_2012_Demand_distributions.pdf",
+      "url": "https://hal.science/hal-00717973/document",
+      "pages": "40",
+      "error": ""
+    },
+    {
+      "no": 3,
+      "ok": true,
+      "file": "papers/03_Syntetos_2015_Intermittent_demands.pdf",
+      "url": "https://www.bauer.uh.edu/egardner/3301H%20Operations%20Management/ESG%20Publications/2015%20Intermittent%20demand%20forecasting.pdf",
+      "pages": "7",
+      "error": ""
+    },
+    {
+      "no": 4,
+      "ok": true,
+      "file": "papers/04_Babai_2022_Lead_time_variance.pdf",
+      "url": "https://hal.science/hal-03415245/document",
+      "pages": "36",
+      "error": ""
+    },
+    {
+      "no": 5,
+      "ok": true,
+      "file": "papers/05_Prak_2017_Safety_stocks.pdf",
+      "url": "https://ris.utwente.nl/ws/portalfiles/portal/253304023/Prak_2017_On_the_calculation_of_safety_stocks.pdf",
+      "pages": "23",
+      "error": ""
+    },
+    {
+      "no": 6,
+      "ok": true,
+      "file": "papers/06_Prak_2019_Forecasting_uncertainty.pdf",
+      "url": "https://pure.rug.nl/ws/files/73673132/1_s2.0_S0169207017301358_main.pdf",
+      "pages": "16",
+      "error": ""
+    },
+    {
+      "no": 7,
+      "ok": true,
+      "file": "papers/07_Lei_2018_Conformal_regression.pdf",
+      "url": "https://www.stat.berkeley.edu/~ryantibs/papers/conformal-jasa.pdf",
+      "pages": "18",
+      "error": ""
+    },
+    {
+      "no": 8,
+      "ok": true,
+      "file": "papers/08_Babai_2021_Compound_Poisson_Bayesian.pdf",
+      "url": "https://pure.port.ac.uk/ws/files/23346518/CHENh_2020_cright_A_compound_Poisson_Bayesian_approach_for_spare_parts_inventory_forecasting.pdf",
+      "pages": "35",
+      "error": ""
+    },
+    {
+      "no": 9,
+      "ok": true,
+      "file": "papers/09_Kupiec_1995_Risk_measurement.pdf",
+      "url": "https://fraser.stlouisfed.org/files/docs/publications/bog_feds/feds_1995-024.pdf",
+      "pages": "47",
+      "error": ""
+    },
+    {
+      "no": 10,
+      "ok": true,
+      "file": "papers/10_Christoffersen_1998_Interval_forecasts.pdf",
+      "url": "https://users.ssc.wisc.edu/~behansen/718/Christoffersen1998.pdf",
+      "pages": "22",
+      "error": ""
+    },
+    {
+      "no": 11,
+      "ok": true,
+      "file": "papers/11_Gneiting_2007_Calibration_sharpness.pdf",
+      "url": "https://sites.stat.washington.edu/raftery/Research/PDF/Gneiting2007jrssb.pdf",
+      "pages": "26",
+      "error": ""
+    },
+    {
+      "no": 12,
+      "ok": true,
+      "file": "papers/12_Kleywegt_2002_Sample_average.pdf",
+      "url": "https://bpb-us-e1.wpmucdn.com/sites.gatech.edu/dist/4/1470/files/2021/03/SIAM-12.pdf",
+      "pages": "24",
+      "error": ""
+    },
+    {
+      "no": 13,
+      "ok": true,
+      "file": "papers/13_Teunter_2010_ABC_classification.pdf",
+      "url": "https://pure.rug.nl/ws/files/156112420/ABC_classification_service_levels_and_inventory_costs.pdf",
+      "pages": "11",
+      "error": ""
+    },
+    {
+      "no": 14,
+      "ok": true,
+      "file": "papers/14_DeSchrijver_2013_Aggregate_constraints.pdf",
+      "url": "https://backoffice.biblio.ugent.be/download/2049517/2049531",
+      "pages": "10",
+      "error": ""
+    },
+    {
+      "no": 15,
+      "ok": false,
+      "file": null,
+      "url": "https://link.springer.com/content/pdf/10.1007/978-3-031-06649-8.pdf",
+      "pages": "",
+      "error": "出版社のPDFリンクからHTMLが返却。著者サイトにも第2版全文PDFのリンクなし。"
+    }
+  ]
+}
